@@ -12,6 +12,8 @@ class TestHolaMundoApp(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         html = response.get_data(as_text=True)
         self.assertIn("¡Hola Mundo!", html)
+        self.assertIn("Eduard Tejada", html)
+        self.assertIn("2025-1162", html)
 
     def test_health_endpoint(self):
         response = self.client.get("/health")

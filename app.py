@@ -52,6 +52,16 @@ HTML_TEMPLATE = """<!DOCTYPE html>
             padding: 14px;
             font-size: 0.9rem;
             color: #93c5fd;
+            line-height: 1.6;
+        }
+        .student {
+            margin-bottom: 16px;
+            font-size: 1.05rem;
+            color: #e2e8f0;
+        }
+        .student span {
+            color: #38bdf8;
+            font-weight: 700;
         }
     </style>
 </head>
@@ -60,6 +70,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         <div class="badge">PRÁCTICA FINAL DEVOPS &bull; CI/CD</div>
         <h1>¡Hola Mundo!</h1>
         <p>Aplicación web en Python (Flask) con pruebas unitarias, Docker y despliegue automático mediante GitHub Actions.</p>
+        <div class="student">
+            Estudiante: <span>Eduard Tejada</span> &bull; Matrícula: <span>2025-1162</span>
+        </div>
         <div class="meta">
             Contenedor / Host: <strong>{{ hostname }}</strong>
         </div>
